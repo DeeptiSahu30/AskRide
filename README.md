@@ -6,6 +6,25 @@ Built with **LangGraph**, **Google Gemini**, **PostgreSQL**, **pandas**, and **S
 
 ---
 
+## 📋 Table of Contents
+
+- [Overview](#-overview)
+- [Architecture](#️-architecture)
+- [Features](#-features)
+- [Prerequisites](#-prerequisites)
+- [Installation](#-installation)
+- [Project Structure](#-project-structure)
+- [Configuration](#️-configuration)
+- [Usage](#-usage)
+- [Agent Descriptions](#-agent-descriptions)
+- [Data Models](#-data-models)
+- [Examples](#-examples)
+- [Troubleshooting](#-troubleshooting)
+- [Deployment](#-deployment)
+- [Contributing](#-contributing)
+
+---
+
 ## 🎯 Overview
 
 The system takes a natural language request and sends it to a **router**. The router decides whether the request is a database question or a file task:
@@ -343,12 +362,6 @@ Contributions are welcome. Please:
 - Keep credentials out of the code
 - Consider security before adding tools that run code or access the file system
 - Add tests for new functionality
-
----
-
-## 📺 Tutorial
-
-The original project tutorial: https://youtu.be/7yOmi4IX-Rs
 
 ---
 
