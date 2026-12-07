@@ -6,25 +6,6 @@ Built with **LangGraph**, **Google Gemini**, **PostgreSQL**, **pandas**, and **S
 
 ---
 
-## 📋 Table of Contents
-
-- [Overview](#-overview)
-- [Architecture](#️-architecture)
-- [Features](#-features)
-- [Prerequisites](#-prerequisites)
-- [Installation](#-installation)
-- [Project Structure](#-project-structure)
-- [Configuration](#️-configuration)
-- [Usage](#-usage)
-- [Agent Descriptions](#-agent-descriptions)
-- [Data Models](#-data-models)
-- [Examples](#-examples)
-- [Troubleshooting](#-troubleshooting)
-- [Deployment](#-deployment)
-- [Contributing](#-contributing)
-
----
-
 ## 🎯 Overview
 
 The system takes a natural language request and sends it to a **router**. The router decides whether the request is a database question or a file task:
@@ -342,29 +323,3 @@ The app can run on Streamlit Community Cloud:
 Files saved by the app are stored on the server and are removed when the app restarts. Generated pandas code runs on the server, so limit who can access a public deployment.
 
 ---
-
-## 🛣️ Roadmap
-
-- Fix output format so JSON requests write `.json` files
-- Use a read-only database user for queries
-- Replace generated `exec` code with fixed transform operations
-- Add tests for routing, path lookup, and SQL cleaning
-- Add download buttons for results
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome. Please:
-
-- Follow the existing code style
-- Document new agents and tools
-- Keep credentials out of the code
-- Consider security before adding tools that run code or access the file system
-- Add tests for new functionality
-
----
-
-## 📄 License
-
-Add your license here, for example MIT.
