@@ -5,7 +5,12 @@ import re
 import streamlit as st
 from langchain_core.messages import HumanMessage
 
-from agents.data_agent import data_agent
+# Copy Streamlit Cloud secrets into environment variables before the
+# agents are imported, because they read os.environ when they load
+for key, value in st.secrets.items():
+    os.environ.setdefault(key, str(value))
+
+from agents.data_agent import data_agent  # noqa: E402
 
 st.set_page_config(
     page_title="AI Data Agent",
